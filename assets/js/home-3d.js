@@ -4,7 +4,7 @@
   const canvas = document.querySelector('#webgl-canvas');
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const scene = new THREE.Scene();
-  scene.fog = new THREE.FogExp2('#0B1120', 0.025);
+  scene.fog = new THREE.FogExp2('#F8FAFC', 0.025);
 
   const camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 200);
   camera.position.set(0, 12, 25);
@@ -13,7 +13,7 @@
   const renderer = new THREE.WebGLRenderer({ canvas, alpha: false, antialias: true, powerPreference: 'low-power' });
   renderer.setSize(window.innerWidth, window.innerHeight);
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
-  renderer.setClearColor('#0B1120', 1);
+  renderer.setClearColor('#F8FAFC', 1);
 
   const gridGroup = new THREE.Group();
   scene.add(gridGroup);
@@ -33,8 +33,8 @@
     pos.setY(i, baseY[i]);
   }
 
-  const wireframe = new THREE.Mesh(planeGeo, new THREE.MeshBasicMaterial({ color: 0x06b6d4, wireframe: true, transparent: true, opacity: 0.14 }));
-  const nodes = new THREE.Points(planeGeo, new THREE.PointsMaterial({ color: 0x67e8f9, size: 0.16, transparent: true, opacity: 0.55 }));
+  const wireframe = new THREE.Mesh(planeGeo, new THREE.MeshBasicMaterial({ color: 0x0891b2, wireframe: true, transparent: true, opacity: 0.22 }));
+  const nodes = new THREE.Points(planeGeo, new THREE.PointsMaterial({ color: 0x0e7490, size: 0.16, transparent: true, opacity: 0.5 }));
   wireframe.frustumCulled = false;
   nodes.frustumCulled = false;
   gridGroup.add(wireframe, nodes);

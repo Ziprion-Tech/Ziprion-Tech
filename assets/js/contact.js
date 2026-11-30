@@ -72,10 +72,10 @@
         return;
       }
       console.error('Form submission error:', json);
-      show('Sorry, your message could not be sent (' + (json.message || 'unknown error') + '). Please email us at hello@semanticreworks.com or message us on WhatsApp.', false);
+      show('Sorry, your message could not be sent (' + (json.message || 'unknown error') + '). Please email us at hello@ziprion.com or message us on WhatsApp.', false);
     } catch (err) {
       console.error('Form network error:', err);
-      show('Sorry, we could not send your message. Please check your internet connection, or email us at hello@semanticreworks.com.', false);
+      show('Sorry, we could not send your message. Please check your internet connection, or email us at hello@ziprion.com.', false);
     }
     btn.textContent = 'Send Message';
     btn.disabled = false;

@@ -58,10 +58,60 @@
   <div class="sec-header reveal">
     <p class="section-label">Proven Execution</p>
     <h1 class="section-title">Architectures we have<br><span class="text-gradient">Designed & Deployed</span></h1>
-    <p class="section-desc">We bridge the space between complex backend logic, heavy industrial hardware telemetry, and stunning user experiences.</p>
+    <p class="section-desc">Real projects across industrial automation, IoT hardware, software platforms and websites &mdash; from substation SCADA to client sites that are live today.</p>
   </div>
 
+  <div class="work-cat reveal">
+    <h2 class="work-cat-title">Industrial Automation &amp; SCADA</h2>
+    <p class="work-cat-desc">PLC, SCADA and energy systems for plants, substations and utilities.</p>
+  </div>
   <div class="port-grid reveal-grid">
+    <div class="port-card">
+      <div class="port-img img-reveal"><img src="./images/work/msf-scada.jpg" alt="Substation SCADA control room login with live telemetry" loading="lazy" width="1200" height="800"><span class="port-chip">Live Demo</span></div>
+      <div class="port-info">
+        <span class="port-tag">Web SCADA + EMS</span>
+        <h3 class="port-title">MSF Substation Control Room</h3>
+        <p class="port-desc">Browser-based SCADA and energy management for a power substation: live single-line view, breaker trip/close with select-before-operate, alarms and five-level role-based access.</p>
+        <div class="port-meta">Tech Stack: <span>React 18 / TypeScript / Zustand</span></div>
+        <a class="port-link" href="https://kushik12debnath-bit.github.io/msf-substation-scada/" target="_blank" rel="noopener noreferrer">View live <span aria-hidden="true">&#8599;</span></a>
+      </div>
+    </div>
+    <div class="port-card">
+      <div class="port-img img-reveal"><img src="./images/cases/iot-water.jpg" alt="Water pipeline with automated valve" loading="lazy" width="1200" height="800"><span class="port-chip">IoT SCADA</span></div>
+      <div class="port-info">
+        <span class="port-tag">Water Management</span>
+        <h3 class="port-title">Smart Valve Controller</h3>
+        <p class="port-desc">Remote valve control and flow monitoring for a water network, with Raspberry Pi field nodes reporting to a live web dashboard.</p>
+        <div class="port-meta">Tech Stack: <span>React / FastAPI / Raspberry Pi</span></div>
+      </div>
+    </div>
+    <div class="port-card">
+      <div class="port-img img-reveal"><img src="./images/cases/plc-panel.jpg" alt="Industrial PLC control panel" loading="lazy" width="1200" height="800"><span class="port-chip">Compliance</span></div>
+      <div class="port-info">
+        <span class="port-tag">SCADA + Audit Ledger</span>
+        <h3 class="port-title">Tamper-Proof Telemetry Audit</h3>
+        <p class="port-desc">SCADA telemetry stored in a time-series database with an immutable audit ledger and one-click NABL / ISO 17025 compliance PDF reports.</p>
+        <div class="port-meta">Tech Stack: <span>FUXA / TimescaleDB / immudb</span></div>
+      </div>
+    </div>
+    <div class="port-card">
+      <div class="port-img img-reveal"><img src="./images/cases/plc-energy.jpg" alt="Energy meters and power monitoring" loading="lazy" width="1200" height="800"><span class="port-chip">Energy</span></div>
+      <div class="port-info">
+        <span class="port-tag">Energy Management</span>
+        <h3 class="port-title">SmartComm EMS Cloud</h3>
+        <p class="port-desc">Energy management web app with consumption trends, load analytics and device-level dashboards for multi-site monitoring.</p>
+        <div class="port-meta">Tech Stack: <span>React / Vite / Recharts</span></div>
+      </div>
+    </div>
+    <div class="port-card">
+      <div class="port-img img-reveal"><img src="./images/cases/saas-service.jpg" alt="Engineer calibrating an instrument on site" loading="lazy" width="1200" height="800"><span class="port-chip">Field Ops</span></div>
+      <div class="port-info">
+        <span class="port-tag">Service Platform</span>
+        <h3 class="port-title">CalibrationPro</h3>
+        <p class="port-desc">End-to-end calibration business platform: instruments, due dates, job scheduling, engineer and tool allocation, certificates and billing.</p>
+        <div class="port-meta">Tech Stack: <span>React / Express / Prisma</span></div>
+      </div>
+    </div>
     <div class="port-card">
       <div class="port-img img-reveal"><img src="./images/hmi-panel.jpg" alt="Industrial machine control panel with touchscreen HMI" loading="lazy" width="1200" height="800"><span class="port-chip">Live HMI</span></div>
       <div class="port-info">
@@ -71,7 +121,90 @@
         <div class="port-meta">Tech Stack: <span>Python / Cloud Sync</span></div>
       </div>
     </div>
-
+  </div>
+  <div class="work-cat reveal">
+    <h2 class="work-cat-title">IoT &amp; Embedded Hardware</h2>
+    <p class="work-cat-desc">Sensors, firmware and edge devices that talk to the cloud.</p>
+  </div>
+  <div class="port-grid reveal-grid">
+    <div class="port-card">
+      <div class="port-img img-reveal"><img src="./images/cases/pcb-sensor.jpg" alt="Custom sensor PCB" loading="lazy" width="1200" height="800"><span class="port-chip">GSM IoT</span></div>
+      <div class="port-info">
+        <span class="port-tag">ESP32 Firmware</span>
+        <h3 class="port-title">Salt IoT Liquid-Level Sensor</h3>
+        <p class="port-desc">ESP32 tank-level sensor using an 8&times;8-zone time-of-flight array, with GSM telemetry over SIM800L and APN settings changeable without reflashing.</p>
+        <div class="port-meta">Tech Stack: <span>ESP32 / VL53L5CX / SIM800L</span></div>
+      </div>
+    </div>
+    <div class="port-card">
+      <div class="port-img img-reveal"><img src="./images/raspberry-pi.jpg" alt="Raspberry Pi board" loading="lazy" width="1200" height="800"><span class="port-chip">Edge Device</span></div>
+      <div class="port-info">
+        <span class="port-tag">Vision + Weighing</span>
+        <h3 class="port-title">OptiBar Live Dashboard</h3>
+        <p class="port-desc">Raspberry Pi dashboard streaming live camera video alongside precision load-cell weight readings from a 24-bit NAU7802 ADC.</p>
+        <div class="port-meta">Tech Stack: <span>Raspberry Pi / Python / IMX219</span></div>
+      </div>
+    </div>
+    <div class="port-card">
+      <div class="port-img img-reveal"><img src="./images/circuit.jpg" alt="Close-up of an electronic circuit board" loading="lazy" width="1200" height="800"><span class="port-chip">Firmware</span></div>
+      <div class="port-info">
+        <span class="port-tag">Camera Module</span>
+        <h3 class="port-title">ESP32-CAM Streaming Firmware</h3>
+        <p class="port-desc">Firmware for the AI Thinker ESP32-CAM: live MJPEG video stream in the browser plus one-button photo capture.</p>
+        <div class="port-meta">Tech Stack: <span>ESP32-CAM / C++</span></div>
+      </div>
+    </div>
+    <div class="port-card">
+      <div class="port-img img-reveal"><img src="./images/led-panel.jpg" alt="Teal LED panel glowing in the dark" loading="lazy" width="1200" height="800"><span class="port-chip">Edge Hardware</span></div>
+      <div class="port-info">
+        <span class="port-tag">Hardware + Software</span>
+        <h3 class="port-title">P10 LED Matrix Dashboard</h3>
+        <p class="port-desc">Engineered an interactive panel array optimized for low-latency visual performance via direct edge hardware microcontrollers.</p>
+        <div class="port-meta">Tech Stack: <span>Raspberry Pi 5 / GPIO / Python</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="work-cat reveal">
+    <h2 class="work-cat-title">Software &amp; SaaS</h2>
+    <p class="work-cat-desc">Business platforms, audit systems and automation tools.</p>
+  </div>
+  <div class="port-grid reveal-grid">
+    <div class="port-card">
+      <div class="port-img img-reveal"><img src="./images/cases/saas-audit.jpg" alt="Auditor reviewing a checklist on a tablet" loading="lazy" width="1200" height="800"><span class="port-chip">Web + Mobile</span></div>
+      <div class="port-info">
+        <span class="port-tag">ISO Audit Platform</span>
+        <h3 class="port-title">GO AUDIT</h3>
+        <p class="port-desc">ISO audit management for a beverage manufacturer covering ISO 45001, 9001, 14001 and FSSC 22000: checklists, CAPA tracking, user roles and reports.</p>
+        <div class="port-meta">Tech Stack: <span>FastAPI / React Native / MongoDB</span></div>
+      </div>
+    </div>
+    <div class="port-card">
+      <div class="port-img img-reveal"><img src="./images/code-laptop.jpg" alt="Laptop showing application code" loading="lazy" width="1200" height="800"><span class="port-chip">Quality Control</span></div>
+      <div class="port-info">
+        <span class="port-tag">Sensory Analysis</span>
+        <h3 class="port-title">Blind Taste Test Platform</h3>
+        <p class="port-desc">Double-blind sensory evaluation for beverage quality control, with coded samples, panel scoring and a BI dashboard for results.</p>
+        <div class="port-meta">Tech Stack: <span>React / TypeScript</span></div>
+      </div>
+    </div>
+    <div class="port-card">
+      <div class="port-img img-reveal"><img src="./images/cases/gr-b2b.jpg" alt="Business growth chart" loading="lazy" width="1200" height="800"><span class="port-chip">Automation</span></div>
+      <div class="port-info">
+        <span class="port-tag">Lead Generation</span>
+        <h3 class="port-title">LeadGen Intelligence</h3>
+        <p class="port-desc">Finds businesses across Google Maps, LinkedIn, Facebook and Instagram, enriches contacts and scores each one&rsquo;s digital presence from 0 to 100.</p>
+        <div class="port-meta">Tech Stack: <span>Python / FastAPI</span></div>
+      </div>
+    </div>
+    <div class="port-card">
+      <div class="port-img img-reveal"><img src="./images/cases/gr-startup.jpg" alt="Team launching a product" loading="lazy" width="1200" height="800"><span class="port-chip">Cloud</span></div>
+      <div class="port-info">
+        <span class="port-tag">SaaS Foundation</span>
+        <h3 class="port-title">SaaS Launchpad</h3>
+        <p class="port-desc">Production SaaS starter with GitHub Actions CI/CD and zero-downtime AWS ECS Fargate deploys with automatic rollback.</p>
+        <div class="port-meta">Tech Stack: <span>FastAPI / React / AWS</span></div>
+      </div>
+    </div>
     <div class="port-card">
       <div class="port-img img-reveal"><img src="./images/analytics-laptop.jpg" alt="Analytics dashboard showing performance graphs on a laptop" loading="lazy" width="1200" height="800"><span class="port-chip">Web Platform</span></div>
       <div class="port-info">
@@ -81,14 +214,59 @@
         <div class="port-meta">Tech Stack: <span>React / Node.js / PostgreSQL</span></div>
       </div>
     </div>
-
+  </div>
+  <div class="work-cat reveal">
+    <h2 class="work-cat-title">Websites</h2>
+    <p class="work-cat-desc">Fast, search-friendly websites for growing businesses.</p>
+  </div>
+  <div class="port-grid reveal-grid">
     <div class="port-card">
-      <div class="port-img img-reveal"><img src="./images/led-panel.jpg" alt="Teal LED panel glowing in the dark" loading="lazy" width="1200" height="800"><span class="port-chip">Edge Hardware</span></div>
+      <div class="port-img img-reveal"><img src="./images/work/alive-dreams.jpg" alt="Alive Dreams Holidays travel website homepage" loading="lazy" width="1200" height="800"><span class="port-chip">Live Site</span></div>
       <div class="port-info">
-        <span class="port-tag">Hardware + Software</span>
-        <h3 class="port-title">P10 LED Matrix Dashboard</h3>
-        <p class="port-desc">Engineered an interactive panel array optimized for low-latency visual performance via direct edge hardware microcontrollers.</p>
-        <div class="port-meta">Tech Stack: <span>Raspberry Pi 5 / GPIO / Python</span></div>
+        <span class="port-tag">Travel Agency</span>
+        <h3 class="port-title">Alive Dreams Holidays</h3>
+        <p class="port-desc">Multi-page travel website for a Kolkata agency: domestic and international packages, trip pages, gallery and enquiry forms.</p>
+        <div class="port-meta">Tech Stack: <span>HTML / CSS / JavaScript</span></div>
+        <a class="port-link" href="https://traveling-v3-0.vercel.app" target="_blank" rel="noopener noreferrer">View live <span aria-hidden="true">&#8599;</span></a>
+      </div>
+    </div>
+    <div class="port-card">
+      <div class="port-img img-reveal"><img src="./images/work/apex-planners.jpg" alt="Apex Building Planners website homepage" loading="lazy" width="1200" height="800"><span class="port-chip">Live Site</span></div>
+      <div class="port-info">
+        <span class="port-tag">Architecture Firm</span>
+        <h3 class="port-title">Apex Building Planners</h3>
+        <p class="port-desc">Website for a Bengaluru architecture, approvals and construction firm, built as a fast single-page app.</p>
+        <div class="port-meta">Tech Stack: <span>React / Vite</span></div>
+        <a class="port-link" href="https://kushik12debnath-bit.github.io/saas-launchpad-web/" target="_blank" rel="noopener noreferrer">View live <span aria-hidden="true">&#8599;</span></a>
+      </div>
+    </div>
+    <div class="port-card">
+      <div class="port-img img-reveal"><img src="./images/work/dr-hasan.jpg" alt="Dr. Hasan Sapui clinic website homepage" loading="lazy" width="1200" height="800"><span class="port-chip">Live Site</span></div>
+      <div class="port-info">
+        <span class="port-tag">Healthcare</span>
+        <h3 class="port-title">Dr. Hasan Sapui Clinic</h3>
+        <p class="port-desc">Website for a homeopathic clinic in Garia, Kolkata, with treatments, clinic details and appointment booking.</p>
+        <div class="port-meta">Tech Stack: <span>HTML / CSS / JavaScript</span></div>
+        <a class="port-link" href="https://dr-hasan-sapui.vercel.app" target="_blank" rel="noopener noreferrer">View live <span aria-hidden="true">&#8599;</span></a>
+      </div>
+    </div>
+    <div class="port-card">
+      <div class="port-img img-reveal"><img src="./images/work/mminds.jpg" alt="MMinds growth engineering website homepage" loading="lazy" width="1200" height="800"><span class="port-chip">Live Site</span></div>
+      <div class="port-info">
+        <span class="port-tag">Growth Agency</span>
+        <h3 class="port-title">MMinds</h3>
+        <p class="port-desc">Website for a growth-engineering agency, auto-deployed to Vercel on every update.</p>
+        <div class="port-meta">Tech Stack: <span>HTML / CSS / Vercel</span></div>
+        <a class="port-link" href="https://mminds-website.vercel.app" target="_blank" rel="noopener noreferrer">View live <span aria-hidden="true">&#8599;</span></a>
+      </div>
+    </div>
+    <div class="port-card">
+      <div class="port-img img-reveal"><img src="./images/cases/gr-local.jpg" alt="Local fitness business" loading="lazy" width="1200" height="800"><span class="port-chip">Local Business</span></div>
+      <div class="port-info">
+        <span class="port-tag">Fitness</span>
+        <h3 class="port-title">I-FIT Gym &amp; Fitness Club</h3>
+        <p class="port-desc">Single-page website for a unisex gym in Sodepur, Kolkata: programs, trainers, pricing and contact.</p>
+        <div class="port-meta">Tech Stack: <span>HTML / Tailwind CSS</span></div>
       </div>
     </div>
   </div>

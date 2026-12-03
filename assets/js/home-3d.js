@@ -1,4 +1,4 @@
-/* Ziprion Tech — animated 3D grid behind the Home hero (Three.js). */
+/* Ziprion — animated 3D grid behind the Home hero (Three.js). */
   import * as THREE from '../vendor/three/three.module.min.js'; // Three.js r160, hosted locally (MIT licence)
 
   const canvas = document.querySelector('#webgl-canvas');

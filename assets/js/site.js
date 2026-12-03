@@ -1,4 +1,4 @@
-/* Ziprion Tech — shared behaviour for every page (homepage + service pages).
+/* Ziprion — shared behaviour for every page (homepage + service pages).
    Plain JavaScript, no dependencies. */
 
 // Mobile menu (called from onclick attributes in the markup)

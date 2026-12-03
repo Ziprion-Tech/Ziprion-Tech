@@ -1,4 +1,4 @@
-/* Ziprion Tech — contact page: pre-select, file check and form submission (Web3Forms). */
+/* Ziprion — contact page: pre-select, file check and form submission (Web3Forms). */
 (function () {
   'use strict';
   var form = document.getElementById('contactForm');
